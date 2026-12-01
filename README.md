@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm Kelvin 👋
 
-<!--
-**KelzIv/KelzIv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the University of Manitoba (Winnipeg, MB). I build web apps, games and database-driven projects, and I coach volleyball on the side.
 
-Here are some ideas to get you started:
+## Featured
+- 🚗 **[GetDrove](https://github.com/Andrew-Ih/COMP-4350-Group5-GetDrove)**: a carpooling platform for UofM students with route-based matching, detour-aware driver acceptance and distance-based cost splitting. Team of 6 (I'm Quality Checker). Microservices, PostGIS, Docker, CI/CD. [Live site](https://getdrove.duckdns.org)
+- 🏘️ **[Community](https://github.com/KelzIv/Community)**: a neighbourhood community web app (TypeScript)
+- 🎮 **[Karma](https://github.com/KelzIv/Karma)**: a 2D top-down game built with Godot (GDScript)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## More projects
+- [TrackIt](https://github.com/KelzIv/TrackIt): JavaScript
+- [FoodieGram-HCI](https://github.com/KelzIv/FoodieGram-HCI): HCI project (HTML)
+- [Object Manager / Garbage Collector](https://github.com/KelzIv/Object-Manager-Garbage-Collector-): memory management in C
+
+## Tech
+TypeScript · JavaScript · Python · C · GDScript · HTML/CSS · SQL · PostgreSQL · Docker · Git · Godot · Android
+
+## Currently learning
+Software architecture and SOLID principles, query optimization, computer graphics
